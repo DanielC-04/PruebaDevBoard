@@ -1,2 +1,2 @@
 # PruebaDevBoard
-Test para funcionalidades - Proyecto Kanban GitiMax
+Test para funcionalidades - Proyecto Kanban CodeKan
